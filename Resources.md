@@ -6,6 +6,10 @@
 
 - https://frontend.turing.edu/projects/module-3/showcase.html
 
+### MVP
+
+- https://docs.google.com/document/d/1uT_14F2LQm9MloB6ktx8rfiom7LVVfNAMTTClyDrPyM/edit
+
 ### Wireframe
 
 - https://www.figma.com/file/283pc6oS1GvIbXMmy90dzZ/fact-distract?node-id=0%3A1
