@@ -16,7 +16,7 @@
 
 ### Code Architecture
 
-- 
+![IMG_0001](https://user-images.githubusercontent.com/79823098/141373121-7aeff1a0-44dd-4d34-bcf2-53ca3b317fb5.jpeg)
 
 ### Design Inspo
 
