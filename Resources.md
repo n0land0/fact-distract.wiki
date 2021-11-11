@@ -1,0 +1,21 @@
+### Project Submission
+
+- https://docs.google.com/spreadsheets/d/1O5tv2wxmzeJp8-vlk5bZNTtRBEYQ4Zk-0SgOuyzzVJg/edit#gid=0
+
+### Project Spec
+
+- https://frontend.turing.edu/projects/module-3/showcase.html
+
+### Wireframe
+
+- https://www.figma.com/file/283pc6oS1GvIbXMmy90dzZ/fact-distract?node-id=0%3A1
+
+### Code Architecture
+
+### Design Inspo
+
+- https://docs.google.com/document/d/1J5BxBjvxqlpEd91REt1dfUYYg-stEsjXFPgRQipor6k/edit
+
+### Fonts
+
+### Color Palettes
