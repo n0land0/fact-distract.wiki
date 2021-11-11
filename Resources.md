@@ -22,6 +22,8 @@
 
 - https://docs.google.com/document/d/1J5BxBjvxqlpEd91REt1dfUYYg-stEsjXFPgRQipor6k/edit
 
+<img width="409" alt="Screen Shot 2021-11-11 at 2 48 40 PM" src="https://user-images.githubusercontent.com/79823098/141373801-91b718ad-5a99-4698-a440-778abffe9a48.png">
+
 ### Fonts
 
 ### Color Palettes
