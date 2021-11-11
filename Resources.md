@@ -14,15 +14,15 @@
 
 - https://www.figma.com/file/283pc6oS1GvIbXMmy90dzZ/fact-distract?node-id=0%3A1
 
-### Code Architecture
+### Component Architecture
 
-![IMG_0001](https://user-images.githubusercontent.com/79823098/141373121-7aeff1a0-44dd-4d34-bcf2-53ca3b317fb5.jpeg)
+<img width="409" alt="component architecture" src="https://user-images.githubusercontent.com/79823098/141373121-7aeff1a0-44dd-4d34-bcf2-53ca3b317fb5.jpeg">
 
 ### Design Inspo
 
 - https://docs.google.com/document/d/1J5BxBjvxqlpEd91REt1dfUYYg-stEsjXFPgRQipor6k/edit
 
-<img width="409" alt="Screen Shot 2021-11-11 at 2 48 40 PM" src="https://user-images.githubusercontent.com/79823098/141373801-91b718ad-5a99-4698-a440-778abffe9a48.png">
+<img width="409" alt="design inspo" src="https://user-images.githubusercontent.com/79823098/141373801-91b718ad-5a99-4698-a440-778abffe9a48.png">
 
 ### Fonts
 
